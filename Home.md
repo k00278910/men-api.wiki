@@ -15,6 +15,10 @@ Set express server routes - listen port 3000
 ** Add Middlewares **
 (different applications use to communicate with each other)
 
+**Express Structure**
+routes-index.js will manage all your public type pages
+api-index.js will manage all your api's
+
 
 
 
