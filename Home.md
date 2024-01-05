@@ -17,7 +17,21 @@ Set express server routes - listen port 3000
 
 **Express Structure**
 routes-index.js will manage all your public type pages
-api-index.js will manage all your api's
+api-index.js will manage all your API's
+
+** Create database on MongoDB Atlas ** 
+** Create connection and handlers config/db.js ** 
+** Install mongoose dependency for Express Mongo Interaction **
+** Create .env file to hold connection credentials **
+** Create user model with schema & add user model access to controller **
+
+-This RESTful API does not contain a 'VIEW' frontend so 'POSTMAN' (OR 'INSOMNIA') is used to test API endpoints.
+** POST data on POSTMAN via the application using 'body parser' (node modules) **
+** Save the data to the Database (controllers/users.js) **
+** In Mongo Atlas go to 'collections' of Cluster to see added data **
+
+
+
 
 
 
