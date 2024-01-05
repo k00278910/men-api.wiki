@@ -1,28 +1,40 @@
 **Project Steps**
 * npm init -y (set up project, create package.json)
+
 * touch .gitignore
 
 **Set Up Express & Nodemon dev dependency**
+
 * npm install -D express nodemon
+
 * touch app.js (creates file)
+
 -Add package.json (in scripts)
+
  "start": "nodemon app.js"
 
 -In app.js ()
 Set express server routes - listen port 3000
+
 * npm run start (run and then view in localhost:3000)
 
 ** Add Middlewares **
 (different applications use to communicate with each other)
 
 **Express Structure**
+
 routes-index.js will manage all your public type pages
+
 api-index.js will manage all your API's
 
 ** Create database on MongoDB Atlas ** 
+
 ** Create connection and handlers config/db.js ** 
+
 ** Install mongoose dependency for Express Mongo Interaction **
+
 ** Create .env file to hold connection credentials **
+
 ** Create user model with schema & add user model access to controller **
 
 -This RESTful API does not contain a 'VIEW' frontend so 'POSTMAN' (OR 'INSOMNIA') is used to test API endpoints.
