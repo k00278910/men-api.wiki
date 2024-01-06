@@ -37,7 +37,7 @@ api-index.js will manage all your API's
 
 ** Create user model with schema & add user model access to controller **
 
--This RESTful API does not contain a 'VIEW' frontend so 'POSTMAN' (OR 'INSOMNIA') is used to test API endpoints.
+-This **RESTful API** does not contain a 'VIEW' frontend so 'POSTMAN' (OR 'INSOMNIA') is used to test API endpoints.
 
 ** POST data on POSTMAN via the application using 'body parser' (node modules) **
 
