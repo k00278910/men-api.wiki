@@ -45,7 +45,9 @@ api-index.js will manage all your API's
 
 ** In Mongo Atlas go to 'collections' of Cluster to see added data **
 
-** add asynch/await **
+** Add asynch/await **
+Asynch function returns a promise.
+A Promise is an object that will produce a single value some time in the future.
 
 
 
