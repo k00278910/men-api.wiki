@@ -51,15 +51,23 @@ A Promise is an object that will produce a single value some time in the future.
 
 **-- CRUD Protocol --**
 **CREATE**
+
 Create User Controller 'createUser' Method
+
 Test endpoints
+
 Body Parser Middleware
+
 Save Data to DB
+
 Add Async/Await
 
 **READ - UPDATE - DELETE**
+
 Setup Delete  Route
+
 Create 'listAll/SingleUser/updateUser/DeleteUser/' Controller Method
+
 Test End Point using 'Postman'
 
 
