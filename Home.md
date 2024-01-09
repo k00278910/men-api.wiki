@@ -73,6 +73,8 @@ Test End Point using 'Postman'
 
 **-- USE REST API ON A DIFFERENT SITE --**
 
+A-Query API from http://localhost:3000/api/users/ B-Then list out to index.html from the test.js
+
 **Access data from external site**
 
 (1) Add external site info in 'test' folder (index.html,test.css,test.js) to be run using Live Server.
