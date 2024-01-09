@@ -71,6 +71,10 @@ Create 'listAll/SingleUser/updateUser/DeleteUser/' Controller Method
 
 Test End Point using 'Postman'
 
+**-- USE REST API ON A DIFFERENT SITE --**
+
+Add external site info in 'test' folder (index.html,test.css,test.js) to be run using liveserver
+
 
 
 
