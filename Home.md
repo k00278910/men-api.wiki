@@ -73,7 +73,13 @@ Test End Point using 'Postman'
 
 **-- USE REST API ON A DIFFERENT SITE --**
 
-Add external site info in 'test' folder (index.html,test.css,test.js) to be run using liveserver
+**Access data from external site**
+
+(1) Add external site info in 'test' folder (index.html,test.css,test.js) to be run using Live Server.
+
+(2) Add CORS dependency to app.js.
+
+
 
 
 
