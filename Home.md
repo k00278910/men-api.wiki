@@ -1,4 +1,4 @@
-**Project Steps**
+**Project Steps (REST API using Mongo-Express-Nodejs)**
 * npm init -y (set up project, create package.json)
 
 * touch .gitignore
@@ -80,6 +80,18 @@ A-Query API from http://localhost:3000/api/users/ B-Then list out to index.html 
 (1) Add external site info in 'test' folder (index.html,test.css,test.js) to be run using Live Server.
 
 (2) Add CORS dependency to app.js.
+
+**RECAP**
+
+Setup a function in test.js to fetch 'getUsers' to fetch data from 'endpoint' (http://localhost:3000/api/users/)
+
+Also in test.js, the data is then converted to 'JSON' (jsonData)
+
+Add each data object to html element
+
+Parse out endpoint data. CORS allows this from different domains.
+
+
 
 
 
